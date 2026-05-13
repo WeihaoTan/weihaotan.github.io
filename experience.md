@@ -11,7 +11,7 @@ show-avatar: false
 
 # RESEARCH
 - Intern | ByteDance Seed  
-11/2024 - Present  
+11/2024 - 05/26  
 Conducted research on building VLM-based generalist game agents.
 
 - Intern | Skywork AI  
